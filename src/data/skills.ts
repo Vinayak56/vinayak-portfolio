@@ -1,11 +1,11 @@
 export const skillCategories = [
   {
-    name: "Languages & technologies",
+    name: "Languages & Technologies",
     blurb: "The languages and frameworks behind the scalable backend and distributed systems I build.",
     chips: ["Python", "Java", "JavaScript", "TypeScript", "Go", "C++", "SQL", "HTML", "CSS", "Node.js", "React"],
   },
   {
-    name: "Software engineering",
+    name: "Software Engineering",
     blurb: "The engineering fundamentals I design and build systems on.",
     chips: ["Data Structures & Algorithms", "OOP", "Microservices", "REST APIs", "Distributed Systems"],
   },
@@ -19,7 +19,7 @@ export const skillCategories = [
     ],
   },
   {
-    name: "AI, ML & data",
+    name: "AI, ML & Data",
     blurb: "Applied machine learning and data tooling, from language models to computer vision.",
     chips: ["NLP", "LSTM", "VGG16 CNN", "ELK Stack", "Firebase"],
   },
